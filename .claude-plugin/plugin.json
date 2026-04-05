@@ -1,0 +1,7 @@
+{
+  "name": "fnos-plugin-dev",
+  "description": "Scaffold and package native fnOS (飞牛OS) NAS plugins (.fpk). Provides complete project generation, build scripts, and deployment guidance for fnOS app development.",
+  "author": {
+    "name": "Lulu"
+  }
+}
